@@ -1,0 +1,5 @@
+scratch/
+.venv/
+.ipynb_checkpoints/
+__pycache__/
+*.pdf
